@@ -1,0 +1,12 @@
+body{
+    background-color: yellow;
+}
+.demo{
+    display:flex;
+    align-items:center;
+    flex-direction: column;
+}
+#pic{
+    width:100px;
+    height:100px;
+}

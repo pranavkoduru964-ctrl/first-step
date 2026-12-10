@@ -1,0 +1,50 @@
+body{
+    display:flex;
+    background-color: skyblue;
+    align-items: center;
+    flex-direction: column;
+}
+.box{
+    transform: translateX(3px);
+    border:2px;
+    border-color: black;
+}
+.cont{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap:5px;
+}
+#ele{
+    text-decoration:none;
+    size: 5px;
+}
+#del{
+    size:5px;
+}
+.cont p{
+    margin:0;
+}
+#button{
+    background:tomato;
+    color:white;
+    box-shadow:0 2px 0 darkred;
+}
+button:active{
+    box-shadow:none;
+    transform:translateY(2px)
+}
+#del{
+    size:2px;
+    background:tomato;
+    color:white;
+    box-shadow:0 2px 0 darkred;
+}
+del:active{
+    box-shadow:none;
+    transform:translateY(2px)
+}
+#inp{
+    height:15px;
+    width:200px;
+}
